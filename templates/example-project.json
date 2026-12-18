@@ -1,0 +1,41 @@
+{
+  "canvas": {"width": 1080, "height": 1350},
+  "theme": {"layout": "editorial"},
+  "posts": [
+    {
+      "id": "001",
+      "label": "Small-space gardening",
+      "number": "01",
+      "kicker": "Start with one pot",
+      "headline": "Make room for something green.",
+      "body": "Choose one herb you cook with, then give it a sunny spot.",
+      "icon": "sprout",
+      "brand": "Your garden notes",
+      "cta": "Save for planting day"
+    },
+    {
+      "id": "002",
+      "label": "Community workshop",
+      "number": "02",
+      "kicker": "Bring your next idea",
+      "headline": "A small idea is a good place to start.",
+      "body": "Sketch it. Explain it. Decide what to try next.",
+      "icon": "bulb",
+      "brand": "Your workshop",
+      "cta": "Details in the caption",
+      "theme": {"layout": "bold"}
+    },
+    {
+      "id": "003",
+      "label": "A simpler workday",
+      "number": "03",
+      "kicker": "One useful habit",
+      "headline": "Choose your next clear step.",
+      "points": ["Name the task.", "Remove one distraction.", "Start with ten minutes."],
+      "icon": "target",
+      "brand": "Your daily notes",
+      "cta": "Try it today",
+      "theme": {"layout": "minimal"}
+    }
+  ]
+}
